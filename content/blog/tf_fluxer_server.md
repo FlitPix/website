@@ -1,6 +1,7 @@
 +++
 title = "TF community on Fluxer is now open!"
 date = 2026-11-29
+updated = 2026-11-29
 [taxonomies]
 tags = ["meta", "transformation", "fluxer", "discord"]
 [extra]
@@ -34,7 +35,7 @@ here's where it differs in the ways i care about (you can find more comparisons 
 - you can use animated emoji in the community (server) it originated from, *for free*. (you still need Plutonium, the Nitro equivalent, to use emojis anywhere.)
 - it's developed by a private [independent Swedish company](https://fluxer.com/help/who-runs-fluxer#legit), with [no ads](https://fluxer.com/help/who-runs-fluxer#ads-and-data) and [no investors](https://fluxer.com/help/who-runs-fluxer#investors). it's [entirely self-funded](https://fluxer.com/help/who-runs-fluxer#how-fluxer-makes-money) with no venture capital funding.
 - it has an [anti-AI stance](https://fluxer.com/ai-stance), for the most part. LLMs are still used for initial drafts of language translations, which are not used until people review them and make corrections. (Discord, meanwhile, has an [AI summaries](https://support.discord.com/hc/en-us/articles/12926016807575-In-Channel-Conversation-Summaries) feature.)
-- it has mobile apps, but the iOS app is not yet available outside of TestFlight, [because Apple can't do their job](https://fluxer.com/help/fluxer-app-store).
+- it has mobile apps, ~~but the iOS app is not yet available outside of TestFlight, because Apple can't do their job~~ **EDIT:** the iOS app is now [on the app store](https://apps.apple.com/us/app/fluxer-open-chat-voice/id6761338365)! it's a two week old version, but we'll take what we can get ig, lol
 - it's more performant than Discord, despite also using Electron.
 - it has built-in features that you'd normally need to install mods or third-party clients to have on Discord, such as custom themes (including CSS modifications).
     - it's worth mentioning that when Discord's [new Rust client](https://twitter.com/svishnevskiy/status/2118081920194203799) rolls out by the end of this year, all client mods, like Vencord and BetterDiscord, will *stop working* and may become significantly harder to implement.
