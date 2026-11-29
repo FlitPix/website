@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1>Blog tag: {{ term.name }}</h1>
+
+<p>For a list of all tags, see <a href="/blog/tags">here</a>.</p>
+
+{% for page in paginator.pages %}
+<article class="post">
+    <p>{{ page.date }}: <a href="{{ page.permalink | safe }}">{{ page.title }}</a></p>
+</article>
+{% endfor %}
+
+{% if paginator.last != paginator.first %}
+<nav>
+    {% if paginator.previous %}
+        <a href="{{ paginator.previous }}">newer</a> -
+    {% endif %}
+
+    {% if paginator.previous or paginator.next %}
+        {{ paginator.current_index }} / {{ paginator.number_pagers }}
+    {% endif %}
+
+    {% if paginator.next %}
+        - <a href="{{ paginator.next }}">older</a>
+    {% endif %}
+</nav>
+{% endif %}
+
+{% endblock content %}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
+        <meta name="og:type" content="website">
+        <meta name="og:site_name" content="Flit's Amazing Cool Website">
+        <meta name="og:locale" content="en_US">
+        <title>Flit's Amazing Cool Website</title>
+        <link rel="stylesheet" type="text/css" href="/assets/css/global.css">
+
+        <!-- IndieWeb auths -->
+        <link rel="me" href="mailto:malikth32@gmail.com">
+        <link rel="me" href="https://bsky.app/profile/flitpix.net">
+        <link rel="me" href="https://guild.pmdcollab.org/@flit">
+        <link rel="me" href="https://www.twitch.tv/flitpix">
+        <link rel="me" href="https://www.furaffinity.net/user/flitpix">
+        <!-- /IndieWeb auths -->
+
+        <!-- Mastodon -->
+        <meta name="fediverse:creator" content="@flit@guild.pmdcollab.org">
+        <!-- /Mastodon -->
+
+        <!-- Twitch live checker -->
+        <script src="/assets/js/twitch-live-checker.js"></script>
+        <!-- /Twitch live checker -->
+    </head>
+
+    <body>
+        <!-- Nav -->
+        <h1 id="nav-title"><a href="/">Flit</a></h1>
+        <section class="section-nav">
+            <nav>
+                <a href="/">Main</a>
+                <a href="/blog">Blog</a>
+                <a href="/about">About</a>
+                <a href="/projects">Projects</a>
+                <a href="/etcetera">Etc.</a>
+            </nav>
+        </section>
+
+        <!-- Page content -->
+        <section class="section-body">
+            <div class="container">
+                {% block content %}{% endblock content %}
+            </div>
+        </section>
+    </body>
+</html>

@@ -1,0 +1,104 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1 class="title">Contact</h1>
+<p><strong>this page requires JavaScript to be enabled.</strong> if you don't want to enable JavaScript, you probably know how to use inspect element to look at my contact info here.</p>
+<p>to contact me, please first click on the link that's relevant to you.</p>
+<p><strong>i want to...</strong></p>
+<ul>
+    <li><a onclick="noContactAd()">advertise a product</a></li>
+    <li><a onclick="noContactSponsor()">ask for a sponsorship on a blog post, YouTube video, or open source project</a></li>
+    <li><a onclick="noContactGuest()">write a guest post on your blog</a></li>
+    <li><a onclick="yesContactHi()">say hi</a></li>
+    <li><a onclick="yesContactRequest()">request that something be removed from your website / GitHub</a></li>
+    <li><a onclick="yesContact()">ask you a question / none of the above</a></li>
+</ul>
+<div id="contact-box"></div>
+
+<script>
+    function noContactAd() {
+        document.getElementById("contact-box").innerHTML = `
+        <h2>STOP.</h2>
+        <p>do not contact me.</p>
+        <p>if you do anyway, i will block your email address.</p>
+        `
+    }
+
+    function noContactSponsor() {
+        document.getElementById("contact-box").innerHTML = `
+        <h2>STOP.</h2>
+        <p>i do not accept sponsorships.</p>
+        <p>do not contact me.</p>
+        <p>if you do anyway, i will ignore you.</p>
+        `
+    }
+
+    function noContactGuest() {
+        document.getElementById("contact-box").innerHTML = `
+        <h2>STOP.</h2>
+        <p>i do not accept requests to write guest posts.</p>
+        <p>do not contact me.</p>
+        <p>if you do anyway, i will ignore you.</p>
+        `
+    }
+
+    function yesContactHi() {
+        document.getElementById("contact-box").innerHTML = `
+        <h2>hiiii!!</h2>
+        <p>i'd be happy to chat with you about whatever and would love to know how you came across my website.</p>
+        <p>see below for contact options :)</p>
+        `
+        contactInfo()
+    }
+
+    function yesContactRequest() {
+        document.getElementById("contact-box").innerHTML = `
+        <h2>sure.</h2>
+        <p>see below for contact options. i'll review your request within a few days.</p>
+        <p>you were probably brought here from another page on this website; if so, please take note of what it says, too.</p>
+        `
+        contactInfo()
+    }
+
+    function yesContact() {
+        document.getElementById("contact-box").innerHTML = `
+        <h2>sure!!</h2>
+        <p>i'd be happy to chat with you about whatever.</p>
+        <p>see below for contact options :)</p>
+        `
+        contactInfo()
+    }
+
+    function contactInfo() {
+        document.getElementById("contact-box").insertAdjacentHTML('beforeend', `
+        <h3>email</h3>
+        <p>feel free to email me at:</p>
+        <p><code>malikth32</code></p>
+        <p><code>AT</code></p>
+        <p><code>gmail</code></p>
+        <p><code>DOT</code></p>
+        <p><code>com</code></p>
+
+        <h3>Matrix</h3>
+        <p>while i have a Matrix account, it is not monitored.</p>
+        <p>please reach out in some other way.</p>
+
+        <h3>Fluxer</h3>
+        <p>my Fluxer handle is not publicly available.</p>
+        <p>if you'd like to chat on Fluxer, and we don't already share a guild, please first reach out in some other way.</p>
+
+        <h3>Discord</h3>
+        <p>my Discord handle is not publicly available.</p>
+        <p>i will not give it out unless we share a guild, because <a href="https://cadence.moe/blog/2020-06-06-why-you-shouldnt-trust-discord">Discord is a morally reprehensible company and platform that you should not use</a>.</p>
+        <p>do not ask for my Discord handle. if you already have it, you can contact me on Discord.</p>
+
+        <h3>everything else</h3>
+        <ul>
+            <li><strong>XMPP:</strong> <code>flit@chat.flitpix.net</code></li>
+            <li><strong>Mastodon:</strong> <a href="https://guild.pmdcollab.org/@flit"><code>@flit@guild.pmdcollab.org</code></a></li>
+            <li><strong>Bluesky:</strong> <a href="https://bsky.app/profile/flitpix.net"><code>@flitpix.net</code></a></li>
+        </ul>
+        `)
+    }
+</script>
+{% endblock content %}

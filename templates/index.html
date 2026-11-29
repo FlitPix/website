@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div id="index-container">
+    <div id="index-recent-blog">
+        <!-- TODO: only show some of my most recent blog posts -->
+        <h2>Recent blog posts</h2>
+            {% set blog_section = get_section(path="blog/_index.md") %}
+            {% for page in blog_section.pages %}
+                <article class="post">
+                    <p>{{ page.date }}: <a href="{{ page.permalink | safe }}">{{ page.title }}</a></p>
+                </article>
+            {% endfor %}
+    </div>
+    <div id="index-greets">
+        <h2>Welcome to Flit's personal website!</h2>
+        <p>Feel free to look around!</p>
+    </div>
+    <!-- BEGIN SOCIAL FEED CODE -->
+    <div id="index-recent-social-posts">
+        <h3>What's Flit doing?</h3>
+        <p>Under construction...</p>
+    </div>
+    <div id="index-recent-social-interacts">
+        <h3>Recent interactions with Flit</h3>
+        <p>Under construction...</p>
+    </div>
+    <!-- END SOCIAL FEED CODE -->
+</div>
+{% endblock content %}
