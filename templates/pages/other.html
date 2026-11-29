@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1 class="title">{{ page.title }}</h1>
+{% if page.updated %}
+<p class="subtitle">Last edited: <strong>{{ page.updated }}</strong></p>
+{% endif %}
+<hr>
+{{ page.content | safe }}
+{% endblock content %}

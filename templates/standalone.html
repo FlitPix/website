@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class=section>
+    {% if section %}
+    <h1 class="title">{{ section.title }}</h1>
+    {{ section.content | safe }}
+    {% elif page %}
+    <h1 class="title">{{ page.title }}</h1>
+    {{ page.content | safe }}
+    {% endif %}
+</div>
+{% endblock content %}

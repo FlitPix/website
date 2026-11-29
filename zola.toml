@@ -1,0 +1,37 @@
+#:tombi schema.strict = false
+title = "Flit's Website"
+author = "Flit"
+base_url = "https://flitpix.net"
+
+# Whether to automatically compile all Sass files in the sass directory
+compile_sass = true
+
+minify_html = false
+
+# Whether to build a search index to be used later on by a JavaScript library
+build_search_index = false
+
+# Tombi will think taxonomy_root is not allowed, but it does work:
+# https://www.getzola.org/documentation/content/taxonomies/#output-paths
+taxonomy_root = "blog"
+taxonomies = [
+    {name = "tags", feed = true, paginate_by = 20}
+]
+
+exclude_paginated_pages_in_sitemap = "all"
+
+[markdown]
+github_alerts = true
+insert_anchor_links = "none"
+
+[markdown.highlighting]
+error_on_missing_language = true
+theme = "night-owl"
+
+[search]
+include_title = true
+include_description = false
+include_date = false
+include_path = false
+include_content = true
+truncate_content_length = 100
